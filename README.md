@@ -14,6 +14,7 @@ The script creates a local Python environment on first launch, installs the back
 
 You can also start the service manually after installing `backend/requirements.txt`:
 
+
 ```bash
 python3 backend/app.py
 ```
