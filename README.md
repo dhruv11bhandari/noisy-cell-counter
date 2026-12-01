@@ -10,6 +10,7 @@ From this folder, run:
 ./start.sh
 ```
 
+
 The script creates a local Python environment on first launch, installs the backend dependencies, starts the Flask service, and serves the frontend at <http://127.0.0.1:8000>. Press Ctrl+C in the terminal to stop it.
 
 You can also start the service manually after installing `backend/requirements.txt`:
