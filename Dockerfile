@@ -7,6 +7,7 @@ COPY backend backend
 COPY frontend frontend
 COPY data data
 RUN useradd -m app && chown -R app /srv
+
 USER app
 WORKDIR /srv/backend
 EXPOSE 8000
